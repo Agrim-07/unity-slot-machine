@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -115,23 +115,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Yes_No_Btn_0
+      name: yes_normal
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 990
-        height: 690
+        x: 70
+        y: 465
+        width: 371
+        height: 142
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d67cbbbed8e6af40800000000000000
-      internalID: 5739530818460350163
+      spriteID: 68718e7e18e0cb54cb5b336898324988
+      internalID: -169610438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no_normal
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 465
+        width: 371
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dac56623e967fc4f8e74dc7fb02516e
+      internalID: 1991888047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yes_hover
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 274
+        width: 371
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 296788e40b3ac1942af8940729cf590b
+      internalID: 1614131810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no_hover
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 274
+        width: 371
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5407e021dd8d748449f617f167ae2f53
+      internalID: -103694802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yes_pressed
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 83
+        width: 371
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41ae323f4d4beaa438e27587354c56fd
+      internalID: -530247132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no_pressed
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 83
+        width: 371
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 977f7bcde5b7e0149a47651f77ac8cd9
+      internalID: 420413673
       vertices: []
       indices: 
       edges: []
@@ -149,7 +259,13 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      no_hover: -103694802
+      no_normal: 1991888047
+      no_pressed: 420413673
+      yes_hover: 1614131810
+      yes_normal: -169610438
+      yes_pressed: -530247132
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
