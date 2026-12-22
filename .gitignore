@@ -1,0 +1,20 @@
+# Folders Unity regenerates
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+
+# IDE files
+/.vs/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# OS files and logs
+.DS_Store
+Thumbs.db
+*.log
