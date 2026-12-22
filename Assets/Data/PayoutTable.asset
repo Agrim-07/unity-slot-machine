@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e2674167db79bf46898d3b72852665f, type: 3}
+  m_Name: PayoutTable
+  m_EditorClassIdentifier: Assembly-CSharp::PayoutTable
+  symbols:
+  - {fileID: 11400000, guid: 161a0640b670e554ea13f9e318aa278c, type: 2}
+  - {fileID: 11400000, guid: 47a9e46f80ab6e640ab5f4af4df70fba, type: 2}
+  - {fileID: 11400000, guid: 13d70c931dff2e24fb62a4ec0dd63608, type: 2}
+  - {fileID: 11400000, guid: 2d7968dde0a837142b28400f71422460, type: 2}
