@@ -20,6 +20,8 @@ public class Wallet
     public int Bet => BetOptions[betIndex];
     public bool CanAffordBet => Credits >= Bet;
     public bool IsOutOfCredits => Credits < BetOptions[0];
+    public bool CanIncreaseBet => betIndex < BetOptions.Length - 1;
+    public bool CanDecreaseBet => betIndex > 0;
 
     public void IncreaseBet() => SetBetIndex(betIndex + 1);
     public void DecreaseBet() => SetBetIndex(betIndex - 1);
