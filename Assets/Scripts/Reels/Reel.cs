@@ -23,7 +23,7 @@ public class Reel : MonoBehaviour
     private float speed;
     private bool isSpinning;
 
-    /// <summary>Raised when the reel has settled.</summary>
+    /// <summary>Raised when the reel lands on its symbol.</summary>
     public event Action Stopped;
 
     public void Initialise(IReadOnlyList<SymbolData> symbols, int startIndex)
@@ -85,6 +85,8 @@ public class Reel : MonoBehaviour
             yield return null;
         }
 
+        Stopped?.Invoke();    // on impact, so the sound matches
+
         // Settle back onto the target.
         for (float t = 0f; t < bounceTime; t += Time.deltaTime)
         {
@@ -96,7 +98,6 @@ public class Reel : MonoBehaviour
         position = target % strip.Count;    // exact alignment, and keeps the number small
         speed = 0f;
         Draw();
-        Stopped?.Invoke();
     }
 
     // The cells are re-used: each shows one of the symbols around the current position.
@@ -112,3 +113,4 @@ public class Reel : MonoBehaviour
         }
     }
 }
+
