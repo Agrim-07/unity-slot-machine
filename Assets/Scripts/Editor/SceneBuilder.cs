@@ -30,7 +30,7 @@ public static class SceneBuilder
         var scaler = canvas.GetComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
         scaler.referenceResolution = new Vector2(1920f, 1080f);
-        scaler.matchWidthOrHeight = 0.5f;
+        scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
 
         Image background = NewImage("Background", canvas.transform, "bg_gradient");
         background.rectTransform.anchorMin = Vector2.zero;
@@ -157,3 +157,4 @@ public static class SceneBuilder
         settings.ApplyModifiedPropertiesWithoutUndo();
     }
 }
+
