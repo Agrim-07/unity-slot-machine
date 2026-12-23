@@ -75,7 +75,7 @@ public static class SceneBuilder
         Set(lever, "upSprite", LoadSprite("slot-machine2"));
         Set(lever, "downSprite", LoadSprite("slot-machine3"));
 
-        Directory.CreateDirectory("Assets/Scenes");
+        UiBuilder.Build(canvas.transform, machine); Directory.CreateDirectory("Assets/Scenes");
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/Main.unity");
         EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene("Assets/Scenes/Main.unity", true) };
         UseNewInputSystem();
@@ -157,4 +157,5 @@ public static class SceneBuilder
         settings.ApplyModifiedPropertiesWithoutUndo();
     }
 }
+
 
