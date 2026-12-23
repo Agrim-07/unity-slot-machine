@@ -77,7 +77,6 @@ public class SlotMachine : MonoBehaviour
         Wallet.AddWinnings(winnings);
         IsSpinning = false;
 
-        Debug.Log($"Win: {winnings}   Credits: {Wallet.Credits}");
         SpinFinished?.Invoke(winnings);
     }
 }

@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>The side lever: a click starts a spin and shows the lever pulled down.</summary>
+/// <summary>The side lever: a click starts a spin, and every spin pulls the lever down.</summary>
 public class LeverView : MonoBehaviour
 {
     [SerializeField] private SlotMachine machine;
@@ -14,15 +14,8 @@ public class LeverView : MonoBehaviour
 
     private void Start()
     {
-        button.onClick.AddListener(Pull);
-    }
-
-    private void Pull()
-    {
-        if (machine.TrySpin())
-        {
-            StartCoroutine(Animate());
-        }
+        button.onClick.AddListener(() => machine.TrySpin());
+        machine.SpinStarted += () => StartCoroutine(Animate());
     }
 
     private IEnumerator Animate()
